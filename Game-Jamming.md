@@ -1,11 +1,11 @@
-# Helpful Resources Used
+## Helpful Resources Used
 * [Phaser](phaser.io)
 * [Game Mechanic Explorer](http://gamemechanicexplorer.com)
 * [HTML5 Phaser Tutorial – Top-Down Games with Tiled](http://www.gamedevacademy.org/html5-phaser-tutorial-top-down-games-with-tiled/)
 
-# Assets Used
+## Assets Used
 * [Rock Tileset](http://opengameart.org/content/rock-tileset)
 
-# Credits and Attributions
+## Credits and Attributions
 * Developed by yabbi and furrot
 
